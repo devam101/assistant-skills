@@ -1,0 +1,4 @@
+interface:
+  display_name: "D HTML Creator"
+  short_description: "Create visual-first interactive HTML from files and data"
+  brand_color: "#6A91A0"

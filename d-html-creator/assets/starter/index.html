@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-motion="playing">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Optional visual-first HTML starter; replace demo content with source-grounded material.">
+  <title>Visual Story — Optional HTML Starter</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f8f9fc; --surface: rgba(255,255,255,.78); --surface-solid: #fff;
+      --text: #20293a; --muted: #677589; --accent: #5a719d; --accent-soft: #e2ebff;
+      --border: rgba(89,110,139,.16); --shadow: 0 24px 70px rgba(44,69,100,.10);
+      --glow-a: #dcdff9; --glow-b: #d8eee7; --glow-c: #fff0e2;
+      --radius: 24px; --content: 1100px;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --background: #111826; --surface: rgba(27,38,57,.82); --surface-solid: #1c2940;
+      --text: #f0f5ff; --muted: #b7c3d6; --accent: #b5cbff; --accent-soft: #2a4067;
+      --border: rgba(191,207,230,.16); --shadow: 0 24px 70px rgba(0,0,0,.23);
+      --glow-a: #2c345f; --glow-b: #153b45; --glow-c: #4b3544;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--background); color: var(--text);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", "Noto Sans Gujarati", sans-serif;
+      font-size: 16px; line-height: 1.6; text-rendering: optimizeLegibility; }
+    [lang="gu"] { font-family: "Hind Vadodara", "Noto Sans Gujarati", Shruti, system-ui, sans-serif; line-height: 1.65; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .skip-link { position: absolute; top: -80px; left: 10px; z-index: 50; padding: 12px; background: var(--surface-solid); }
+    .skip-link:focus { top: 8px; }
+    .ambient { position: fixed; width: min(54vw, 680px); aspect-ratio: 1; border-radius: 50%;
+      filter: blur(80px); opacity: .43; z-index: -1; pointer-events: none; animation: float 17s ease-in-out infinite alternate; }
+    .a1 { background: var(--glow-a); top: -190px; left: -110px; }
+    .a2 { background: var(--glow-b); top: 24%; right: -190px; animation-delay: -6s; }
+    .a3 { background: var(--glow-c); bottom: -190px; left: 12%; animation-delay: -11s; }
+    @keyframes float { to { transform: translate(48px, 28px) scale(1.08); } }
+    .container { width: min(calc(100% - 48px), var(--content)); margin-inline: auto; }
+    .topbar { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(18px);
+      background: color-mix(in srgb, var(--background), transparent 14%); border-bottom: 1px solid var(--border); }
+    .topline { display: flex; min-height: 76px; justify-content: space-between; align-items: center; gap: 22px; }
+    .brand { font-size: .85rem; font-weight: 850; letter-spacing: .115em; text-transform: uppercase; white-space: nowrap; }
+    .brand .dot { color: var(--accent); }
+    nav { display: flex; align-items: center; gap: clamp(10px, 2.3vw, 30px); }
+    nav a { font-size: .85rem; color: var(--muted); font-weight: 650; }
+    nav a:hover { color: var(--text); }
+    .controls { display: flex; gap: 7px; }
+    button { font: inherit; cursor: pointer; border: 1px solid var(--border); border-radius: 999px;
+      padding: 9px 14px; color: var(--text); background: var(--surface); font-weight: 650; }
+    button:hover { background: var(--accent-soft); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: .73rem;
+      text-transform: uppercase; letter-spacing: .14em; font-weight: 850; }
+    .eyebrow::before { content: ""; display: inline-block; width: 21px; height: 2px; background: currentColor; }
+    .hero { min-height: 72vh; padding: clamp(70px, 10vh, 140px) 0 90px; display: grid;
+      grid-template-columns: minmax(0,1fr) .67fr; align-items: center; gap: clamp(28px, 5vw, 86px); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { font-size: clamp(2.9rem, 6vw, 5.9rem); line-height: 1.02; letter-spacing: -.065em; margin: 24px 0 24px; font-weight: 750; }
+    .hero p { color: var(--muted); font-size: clamp(1.04rem, 1.6vw, 1.28rem); max-width: 520px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+    .primary { background: var(--text); border-color: var(--text); color: var(--background); padding: 11px 20px; }
+    .primary:hover { background: var(--accent); border-color: var(--accent); color: var(--background); }
+    .visual { height: 390px; position: relative; display: grid; place-items: center; }
+    .orbit { position: absolute; border: 1px solid var(--border); border-radius: 50%; inset: 0; animation: spin 58s linear infinite; }
+    .orbit::before { content: ""; display: block; position: absolute; top: 16%; left: 12%; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); }
+    .orbit.inner { inset: 17%; animation-direction: reverse; animation-duration: 41s; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .hero-tile { position: relative; z-index: 2; width: min(290px, 78%); padding: 32px; border-radius: 28px;
+      background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); backdrop-filter: blur(20px); }
+    .icon { display: grid; place-items: center; width: 55px; height: 55px; border-radius: 16px; background: var(--accent-soft);
+      color: var(--accent); margin-bottom: 20px; font-size: 1.4rem; }
+    .hero-tile strong { display: block; font-size: 1.2rem; margin-bottom: 8px; }
+    .hero-tile span, .small { color: var(--muted); font-size: .86rem; }
+    .section { padding: 82px 0; scroll-margin-top: 82px; }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: 28px; }
+    h2 { font-size: clamp(2rem, 3.6vw, 3.15rem); line-height: 1.13; letter-spacing: -.045em; margin: 12px 0 0; }
+    .section-heading p { max-width: 330px; margin: 0; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: clamp(22px, 3vw, 34px); min-height: 230px; box-shadow: var(--shadow); transition: transform .25s ease, border-color .25s ease; }
+    .card:hover { transform: translateY(-5px); border-color: var(--accent); }
+    .card .number { color: var(--accent); font-size: .86rem; letter-spacing: .09em; font-weight: 850; }
+    .card h3 { font-size: 1.4rem; line-height: 1.2; margin: 37px 0 12px; letter-spacing: -.025em; }
+    .card p { color: var(--muted); margin: 0; font-size: .94rem; }
+    .panel { display: grid; grid-template-columns: .88fr 1.12fr; border-radius: 30px; overflow: hidden;
+      border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); }
+    .panel-copy { padding: clamp(28px, 4vw, 55px); }
+    .panel-copy p { color: var(--muted); }
+    .diagram { background: var(--accent-soft); padding: 38px; display: grid; place-items: center; }
+    .diagram svg { width: 100%; max-width: 420px; overflow: visible; }
+    .footer { margin-top: 78px; border-top: 1px solid var(--border); padding: 30px 0 60px; color: var(--muted); font-size: .82rem; }
+    .reveal { opacity: 1; transform: none; }
+    html.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
+    html.js .reveal.visible { opacity: 1; transform: none; }
+    :root[data-motion="paused"] .ambient, :root[data-motion="paused"] .orbit { animation-play-state: paused; }
+    :root[data-motion="paused"] .reveal { opacity: 1!important; transform: none!important; transition: none!important; }
+    @media (max-width: 850px) {
+      .topline { gap: 12px; flex-wrap: wrap; padding-block: 14px; }
+      nav { order: 3; width: 100%; justify-content: center; }
+      .hero { grid-template-columns: 1fr; padding-top: 75px; gap: 14px; }
+      .hero-tile { width: 310px; }
+      .visual { height: 320px; }
+      .grid { grid-template-columns: 1fr 1fr; }
+      .panel { grid-template-columns: 1fr; }
+      .section-heading { align-items: start; flex-direction: column; }
+    }
+    @media (max-width: 580px) {
+      .container { width: min(calc(100% - 30px), var(--content)); }
+      .brand { font-size: .72rem; }
+      button { padding: 8px 10px; font-size: .8rem; }
+      nav { gap: 19px; }
+      .hero { padding-top: 55px; }
+      .grid { grid-template-columns: 1fr; }
+      .card { min-height: 180px; }
+      .card h3 { margin-top: 22px; }
+      .section { padding: 58px 0; }
+      .diagram { padding: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .001ms!important; transition-duration: .001ms!important; scroll-behavior: auto!important; }
+      .reveal { opacity: 1!important; transform: none!important; }
+    }
+    @media print {
+      body { background: white; color: black; }
+      .topbar, .ambient, .hero-actions, .controls { display: none!important; }
+      .hero { min-height: auto; padding: 35px 0; }
+      .reveal { opacity: 1!important; transform: none!important; }
+      .card, .panel, .hero-tile { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient a1" aria-hidden="true"></div><div class="ambient a2" aria-hidden="true"></div><div class="ambient a3" aria-hidden="true"></div>
+  <header class="topbar"><div class="container topline">
+    <a href="#top" class="brand">Visual <span class="dot">/</span> Experience</a>
+    <nav aria-label="Main navigation"><a href="#overview">Overview</a><a href="#structure">Structure</a><a href="#method">Method</a></nav>
+    <div class="controls"><button type="button" id="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">Dark mode</button>
+      <button type="button" id="motion-toggle" aria-label="Pause animations" aria-pressed="false">Pause motion</button></div>
+  </div></header>
+  <main id="main">
+    <div class="container">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="reveal visible"><span class="eyebrow">Optional starter example</span>
+          <h1 id="hero-title">Make information feel intuitive.</h1>
+          <p>This is a reusable design demonstration, not a completed report. Replace this text, sections and visual language with the user's actual source-grounded content.</p>
+          <div class="hero-actions"><a href="#overview" class="primary" style="border-radius:999px;padding:12px 22px;font-weight:750">Explore sections</a><a href="#method" style="padding:12px 6px;font-weight:700">See approach →</a></div>
+        </div>
+        <div class="visual" aria-label="Illustrative layered interface composition">
+          <div class="orbit" aria-hidden="true"></div><div class="orbit inner" aria-hidden="true"></div>
+          <div class="hero-tile"><div class="icon" aria-hidden="true">◇</div><strong>Visual clarity</strong><span>Purposeful hierarchy, supported evidence and considered interaction.</span></div>
+        </div>
+      </section>
+      <section class="section" id="overview" aria-labelledby="overview-heading">
+        <div class="section-heading reveal"><div><span class="eyebrow">01 / Overview</span><h2 id="overview-heading">Designed around meaning.</h2></div><p>These are example content categories, not factual metrics or customer claims.</p></div>
+        <div class="grid">
+          <article class="card reveal"><span class="number">01</span><h3>Context</h3><p>Lead with the reader's purpose and the essential background.</p></article>
+          <article class="card reveal"><span class="number">02</span><h3>Evidence</h3><p>Make source-backed facts inspectable and visually understandable.</p></article>
+          <article class="card reveal"><span class="number">03</span><h3>Understanding</h3><p>Use diagrams and interaction only where they meaningfully help.</p></article>
+        </div>
+      </section>
+      <section class="section" id="structure" aria-labelledby="structure-heading">
+        <div class="section-heading reveal"><div><span class="eyebrow">02 / Structure</span><h2 id="structure-heading">A coherent visual flow.</h2></div></div>
+        <div class="panel reveal"><div class="panel-copy"><span class="eyebrow">Example diagram</span><h2>From input to insight.</h2><p>Adapt the information architecture to the actual story, rather than forcing a standard number of sections or decorative charts.</p><p class="small">Illustrative process — no external facts claimed.</p></div>
+          <div class="diagram">
+            <svg viewBox="0 0 420 240" role="img" aria-label="Example three-step flow from input through synthesis to presentation">
+              <defs><linearGradient id="stepfill" x1="0" x2="1"><stop stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#ffffff" stop-opacity=".6"/></linearGradient></defs>
+              <path d="M110 118 H185 M235 118 H310" fill="none" stroke="var(--accent)" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round"/>
+              <g fill="url(#stepfill)" stroke="var(--accent)" stroke-opacity=".4"><rect x="8" y="65" rx="19" width="104" height="106"/><rect x="157" y="65" rx="19" width="106" height="106"/><rect x="310" y="65" rx="19" width="102" height="106"/></g>
+              <g fill="#344965" font-size="13" font-family="system-ui" font-weight="700" text-anchor="middle"><text x="60" y="122">Input</text><text x="210" y="122">Synthesis</text><text x="360" y="122">Visual</text></g>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="method" aria-labelledby="method-heading">
+        <div class="section-heading reveal"><div><span class="eyebrow">03 / Method</span><h2 id="method-heading">Ready to adapt.</h2></div><p>Light and dark modes, keyboard-accessible navigation and reduced-motion support are available in this example.</p></div>
+        <div class="grid"><article class="card reveal"><span class="number">A</span><h3>Source first</h3><p>Preserve approved wording, metrics and context.</p></article>
+          <article class="card reveal"><span class="number">B</span><h3>Design second</h3><p>Choose the visual grammar requested for the task.</p></article>
+          <article class="card reveal"><span class="number">C</span><h3>Verify before handoff</h3><p>Review usability, accessibility and content integrity.</p></article></div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="container">Optional D HTML Creator starter — all displayed copy and process labels are illustrative.</div></footer>
+  <script>
+    (() => {
+      document.documentElement.classList.add('js');
+      const root = document.documentElement;
+      const themeBtn = document.querySelector('#theme-toggle');
+      const motionBtn = document.querySelector('#motion-toggle');
+      let choice = null;
+      try { choice = localStorage.getItem('visual-html-theme'); } catch (_) {}
+      const dark = choice ? choice === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const setTheme = (isDark) => {
+        root.dataset.theme = isDark ? 'dark' : 'light';
+        themeBtn.textContent = isDark ? 'Light mode' : 'Dark mode';
+        themeBtn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+        themeBtn.setAttribute('aria-pressed', String(isDark));
+        try { localStorage.setItem('visual-html-theme', root.dataset.theme); } catch (_) {}
+      };
+      setTheme(dark);
+      themeBtn.addEventListener('click', () => setTheme(root.dataset.theme !== 'dark'));
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const setMotion = (paused) => {
+        root.dataset.motion = paused ? 'paused' : 'playing';
+        motionBtn.textContent = paused ? 'Resume motion' : 'Pause motion';
+        motionBtn.setAttribute('aria-label', paused ? 'Resume animations' : 'Pause animations');
+        motionBtn.setAttribute('aria-pressed', String(paused));
+      };
+      setMotion(prefersReduced);
+      motionBtn.addEventListener('click', () => setMotion(root.dataset.motion !== 'paused'));
+      const sections = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !prefersReduced) {
+        const observer = new IntersectionObserver(items => items.forEach(item => {
+          if (item.isIntersecting) { item.target.classList.add('visible'); observer.unobserve(item.target); }
+        }), { threshold: .08 });
+        sections.forEach(el => observer.observe(el));
+      } else sections.forEach(el => el.classList.add('visible'));
+    })();
+  </script>
+</body>
+</html>
