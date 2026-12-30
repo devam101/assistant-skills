@@ -1,0 +1,13 @@
+interface:
+  display_name: D-Idea Refine
+  short_description: Refine, expand, stress-test, and sharpen an existing idea into
+    an actionable concept.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
