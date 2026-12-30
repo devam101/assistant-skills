@@ -1,0 +1,3 @@
+interface:
+  display_name: "Binder Console Highlights"
+  short_description: "Mark exact console cues in a trainer DOCX from the authoritative presentation and other media sources."

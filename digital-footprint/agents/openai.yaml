@@ -1,0 +1,3 @@
+interface:
+  display_name: "Digital Footprint"
+  short_description: "Audit the user's own public-facing information and draft a private remediation and follow-up plan."

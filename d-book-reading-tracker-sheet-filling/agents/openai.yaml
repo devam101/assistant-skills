@@ -1,0 +1,3 @@
+interface:
+  display_name: "Book Reading Tracker Sheet Filling"
+  short_description: "Prepare or verify book tracker entries using the existing sheet schema and duplicate checks."

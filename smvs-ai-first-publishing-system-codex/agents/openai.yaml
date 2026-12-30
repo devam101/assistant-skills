@@ -1,0 +1,3 @@
+interface:
+  display_name: "SMVS AI-First Publishing System (Codex)"
+  short_description: "Coordinate human-reviewed translation and publishing projects from source brief to release checks."

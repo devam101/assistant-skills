@@ -1,0 +1,3 @@
+interface:
+  display_name: "DSSP Attendance"
+  short_description: "Verify date-bounded attendance from approved records and draft a leave message when requested."

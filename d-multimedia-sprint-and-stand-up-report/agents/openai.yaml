@@ -1,0 +1,3 @@
+interface:
+  display_name: "Multimedia Sprint and Stand-Up Report"
+  short_description: "Draft a verified sprint report or stand-up snapshot without changing sprint state."

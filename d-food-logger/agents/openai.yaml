@@ -1,0 +1,3 @@
+interface:
+  display_name: "Food Logger"
+  short_description: "Prepare or record a verified meal or custom-food entry in the user's approved nutrition log."

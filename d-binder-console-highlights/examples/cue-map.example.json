@@ -1,0 +1,17 @@
+{
+  "highlights": [
+    {
+      "text": "Introduce the sample exercise",
+      "color": "yellow"
+    },
+    {
+      "text": "Play the fictional demonstration",
+      "color": "cyan",
+      "occurrence": 1
+    },
+    {
+      "text": "Open the practice handout",
+      "color": "green"
+    }
+  ]
+}

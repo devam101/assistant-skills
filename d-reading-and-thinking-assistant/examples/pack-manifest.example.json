@@ -1,0 +1,9 @@
+{
+  "title": "Example reading pack",
+  "sources": [
+    {
+      "label": "Example source supplied by the user",
+      "path": "example-input.pdf"
+    }
+  ]
+}

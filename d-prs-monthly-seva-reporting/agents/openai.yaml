@@ -1,0 +1,3 @@
+interface:
+  display_name: "PRS Monthly Seva Reporting"
+  short_description: "Reconcile cross-department work items and time entries for an evidence-based monthly Seva report."

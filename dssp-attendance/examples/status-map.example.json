@@ -1,0 +1,10 @@
+{
+  "scope": "Fictional example only",
+  "participantId": null,
+  "statusMapping": {
+    "P": "present",
+    "A": "absent",
+    "L": "leave"
+  },
+  "officialCodeMapRequired": true
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Shopping Assistant"
+  short_description: "Verify products, sellers, stock, total cost, and checkout details for an agreed purchase."

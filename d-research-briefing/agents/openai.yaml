@@ -1,0 +1,3 @@
+interface:
+  display_name: "Research Briefing"
+  short_description: "Convert evidence into a decision-focused briefing, presentation, or supporting table."

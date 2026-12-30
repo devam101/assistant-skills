@@ -1,0 +1,3 @@
+interface:
+  display_name: "Why Companion"
+  short_description: "Guide a layered reflection dialogue using one open question at a time."

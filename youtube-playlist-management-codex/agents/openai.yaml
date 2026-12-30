@@ -1,0 +1,3 @@
+interface:
+  display_name: "YouTube Playlist Management (Codex)"
+  short_description: "Classify existing videos and verify playlist membership and metadata."

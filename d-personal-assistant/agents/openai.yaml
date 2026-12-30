@@ -1,0 +1,3 @@
+interface:
+  display_name: "Personal Assistant"
+  short_description: "Route delegated operational work to the appropriate authorized source or specialist."

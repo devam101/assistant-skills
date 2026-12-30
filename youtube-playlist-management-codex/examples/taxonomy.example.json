@@ -1,0 +1,14 @@
+{
+  "channelId": null,
+  "departments": [
+    "Sample Department"
+  ],
+  "playlistFamilies": [
+    "Published",
+    "Review",
+    "Assets",
+    "Learning",
+    "Cancelled"
+  ],
+  "titlePattern": "Project name | Work item | Department | Version"
+}

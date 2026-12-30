@@ -1,0 +1,3 @@
+interface:
+  display_name: "Multimedia Sprint Report Printing"
+  short_description: "Export and combine the four approved sprint-report sources into one verified print packet."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Jira–Azure Sync"
+  short_description: "Preview and reconcile linked Jira and Azure DevOps work items within an approved project scope."
