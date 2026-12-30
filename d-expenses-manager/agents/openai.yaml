@@ -1,0 +1,3 @@
+interface:
+  display_name: "Expenses Manager"
+  short_description: "Enter and correct expenses, reconcile statement debits, and prepare a monthly dashboard."

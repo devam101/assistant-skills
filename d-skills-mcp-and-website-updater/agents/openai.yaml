@@ -1,0 +1,3 @@
+interface:
+  display_name: "Skills, MCP and Website Updater"
+  short_description: "Audit and maintain skill, connector, and website catalogs and their approved artifact mirrors."

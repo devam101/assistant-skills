@@ -1,0 +1,3 @@
+interface:
+  display_name: "Calendar Assistant"
+  short_description: "Resolve availability, plan calendar blocks, and reconcile calendar events and task links."

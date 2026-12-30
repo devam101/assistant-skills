@@ -1,0 +1,3 @@
+interface:
+  display_name: "PRS Secretary Meeting Reporting"
+  short_description: "Assemble an on-demand secretary meeting PDF package from approved report sources and native exports."

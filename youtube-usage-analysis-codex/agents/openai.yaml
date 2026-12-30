@@ -1,0 +1,3 @@
+interface:
+  display_name: "YouTube Usage Analysis (Codex)"
+  short_description: "Audit private Google Takeout inputs, calculate usage trends, and review the local dashboard publication workflow."

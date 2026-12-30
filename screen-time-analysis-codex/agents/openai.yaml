@@ -1,0 +1,3 @@
+interface:
+  display_name: "Screen Time Analysis (Codex)"
+  short_description: "Capture and validate native weekly screen time, rebuild a local dashboard, and verify authorized delivery."

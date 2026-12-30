@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "isoWeek": "2030-W02",
+  "start": "2030-01-07",
+  "end": "2030-01-13",
+  "capturedAt": null,
+  "sourceUpdatedAt": null,
+  "coverage": "partial",
+  "gaps": [
+    "Synthetic fixture. Daily detail and device breakdown were omitted."
+  ],
+  "provenance": {
+    "kind": "synthetic",
+    "path": null,
+    "reportUrl": null
+  },
+  "views": [
+    {
+      "key": "all",
+      "name": "All Devices",
+      "total": {
+        "raw": "1h 15m",
+        "seconds": 4500,
+        "precision": "displayed minutes"
+      },
+      "average": null,
+      "daily": null,
+      "pickups": null,
+      "pickupsTotal": null,
+      "notifications": null,
+      "notificationsTotal": null,
+      "categories": [],
+      "apps": [],
+      "firstUse": null,
+      "notificationApps": null,
+      "rawCapture": {}
+    }
+  ]
+}

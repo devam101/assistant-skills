@@ -1,0 +1,3 @@
+interface:
+  display_name: "Personal Monthly Planning"
+  short_description: "Reconcile a month of commitments with source calendars, programme changes, routines, and available time."

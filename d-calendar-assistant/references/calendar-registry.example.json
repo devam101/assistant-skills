@@ -1,0 +1,22 @@
+{
+  "example": true,
+  "timeZone": "Etc/UTC",
+  "calendars": [
+    {
+      "alias": "Personal",
+      "calendarId": null,
+      "includeInAvailability": true
+    },
+    {
+      "alias": "Projects",
+      "calendarId": null,
+      "includeInAvailability": true
+    },
+    {
+      "alias": "Reference only",
+      "calendarId": null,
+      "includeInAvailability": false
+    }
+  ],
+  "taskTracker": null
+}

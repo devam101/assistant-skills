@@ -1,0 +1,3 @@
+interface:
+  display_name: "SSP Monthly Planning"
+  short_description: "Plan programs by month and group, record verified actuals, and reconcile monthly or retreat reports."

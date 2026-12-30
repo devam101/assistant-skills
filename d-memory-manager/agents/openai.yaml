@@ -1,0 +1,3 @@
+interface:
+  display_name: "Memory Manager"
+  short_description: "Review evidence, maintain a layered memory store, and produce session wrap-ups with controlled promotion."

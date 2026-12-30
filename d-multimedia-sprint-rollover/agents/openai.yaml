@@ -1,0 +1,3 @@
+interface:
+  display_name: "Multimedia Sprint Rollover"
+  short_description: "Review and apply a scoped Azure sprint rollover using the verified iteration and configured mapping."
