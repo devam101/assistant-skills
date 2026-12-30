@@ -1,0 +1,3 @@
+interface:
+  display_name: "PDF to Markdown Reference"
+  short_description: "Convert PDFs into complete or focused, page-traceable Markdown references"
