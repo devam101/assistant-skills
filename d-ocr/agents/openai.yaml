@@ -1,0 +1,12 @@
+interface:
+  display_name: d ocr
+  short_description: OCR document, image and photo
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

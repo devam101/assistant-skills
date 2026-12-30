@@ -1,0 +1,7 @@
+interface:
+  display_name: D English Writing Style
+  short_description: Natural English writing for D, clear, direct, adaptable, and unslopped
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false

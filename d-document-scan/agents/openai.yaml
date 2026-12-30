@@ -1,0 +1,12 @@
+interface:
+  display_name: D Document Scan
+  short_description: Crop, Whiteboard-enhance, PDF, and file document scans to Drive.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

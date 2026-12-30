@@ -1,0 +1,12 @@
+interface:
+  display_name: D Gujarati Writing Style
+  short_description: Natural Gujarati-first writing for D, including SMVS and leadership material
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
