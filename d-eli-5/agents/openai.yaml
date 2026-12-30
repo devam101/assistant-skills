@@ -1,0 +1,13 @@
+interface:
+  display_name: "D-ELI-5"
+  short_description: "Teach complex ideas simply with progressive depth and visual learning."
+  default_prompt: "Use @D-ELI-5 to explain this clearly, visually, and at the depth I request."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true
