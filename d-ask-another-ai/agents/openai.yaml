@@ -1,0 +1,3 @@
+interface:
+  display_name: "D-Ask Another AI"
+  short_description: "Ask one or more external AIs through a signed-in browser and return their completed responses."
