@@ -1,0 +1,13 @@
+interface:
+  display_name: EPUB Conversion
+  short_description: Apply the EPUB Conversion workflow.
+  default_prompt: Use @d-epub-conversion for this task.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
