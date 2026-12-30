@@ -1,0 +1,5 @@
+interface:
+  display_name: "Formatting Style SMVS"
+  short_description: "Dynamic SMVS document formatting based on SSP Growth & Support V7."
+policy:
+  allow_implicit_invocation: true
